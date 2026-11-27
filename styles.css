@@ -1,9 +1,17 @@
 :root {
-  --shadow-colour: #522b47;
+  /* Main Body colours light */
+  --shadow-colour-light: #522b47;
   --background-colour-light: white;
   --text-light: black;
   --links-column-background-light: #f9e784;
   --header-footer-background-light: #f9e784;
+
+  /* Main Body colours dark */
+  --shadow-colour-dark: #483C32;
+  --background-colour-dark: darkgray;
+  --text-dark: white;
+  --links-column-background-dark: #f9e784;
+  --header-footer-background-dark: #f9e784;
 
   /* Data row light background colours */
   --data-row-bg-light-1: #bdfffd;
@@ -12,6 +20,7 @@
   --data-row-bg-light-4: #d4abef;
   --data-row-bg-light-5: #dfd5ff;
   --data-row-bg-light-6: #d0e5ff;
+  /* Data row dark colours*/
   --data-row-bg-dark: #393D47;
 }
 
@@ -105,7 +114,7 @@ footer {
     border-radius: 5px;
     border-style: solid;
     border-color:black;
-    box-shadow: 5px 5px 5px var(--shadow-colour);
+    box-shadow: 5px 5px 5px var(--shadow-colour-light);
 }
 
 .data-row:nth-child(6n+1) {
@@ -142,7 +151,7 @@ button {
   display: inline-block;
   margin: 0px 0px;
   cursor: pointer;
-  box-shadow: 5px 5px 5px var(--shadow-colour);
+  box-shadow: 5px 5px 5px var(--shadow-colour-light);
 }
 
 .links-column button {
@@ -155,7 +164,7 @@ button {
   display: inline-block;
   margin: 0px 0px;
   cursor: pointer;
-  box-shadow: 3px 3px 3px var(--shadow-colour);
+  box-shadow: 3px 3px 3px var(--shadow-colour-light);
 }
 
 
@@ -228,17 +237,25 @@ a:hover {
 
 @media (prefers-color-scheme: dark) {
   body {
-    background-color: var(--data-row-bg-dark);
-    color: white;
+    background-color: var(--background-colour-dark);
+    color: var(--text-dark);
+  }
+  header, footer {
+    background: var(--header-footer-background-dark);
+    /*color: var(--text-dark);*/
+    color: black;
+}
+  header {
+    box-shadow: 0px 5px 5px var(--shadow-colour-dark);
   }
   .data-row {
       padding: 0.75rem 0.75rem 0.75rem 0.75rem; /* t r b l Space between rows */
-      background-color: darkgray;
+      background-color: var(--data-row-bg-dark);
       /*border-bottom: 1px solid #ddd; /* Light border between rows */
       margin: 1.25rem 0px 1.25rem 0.75rem;
       border-radius: 5px;
       border-style: solid;
-      box-shadow: 5px 5px 5px var(--shadow-colour);
+      box-shadow: 5px 5px 5px var(--shadow-colour-dark);
   }
   
   .data-row:nth-child(6n+1) {
@@ -270,4 +287,19 @@ a:hover {
       border-color: var(--data-row-bg-light-6);
       background-color: var(--data-row-bg-dark);
   }
+
+  .links-column {
+    flex: 1; /* This column takes up one share of space */
+    max-width: 250px;
+    color: black;
+    background-color: var(--links-column-background-dark); /* Light background for visibility */
+    padding: 0.75rem 0.75rem 0px 0.75rem; /* t r b l Space between rows */
+    margin: 1.25rem 0.75rem 1.25rem 1.25rem;
+    border-radius: 5px;
+    border-style: solid;
+    border-color:black;
+    box-shadow: 5px 5px 5px var(--shadow-colour-dark);
+    height: fit-content;
+    /*border-right: 2px solid #ccc; /* Optional border between columns */
+}
 }
