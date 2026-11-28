@@ -16,22 +16,22 @@
         <div id="links-column-container"></div>
 
         <div class="data-column">
-            <a href="/blog-posts/article1.html" class="data-row blog-link">
+            <a href="blog-posts/article1.html" class="data-row blog-link">
                 <h2>Article 1: First Post</h2>
                 <p>I thought it would be interesting to make a blog page...</p>
             </a>
 
-            <a href="/blog-posts/article2.html" class="data-row blog-link">
+            <a href="blog-posts/article2.html" class="data-row blog-link">
                 <h2>Article 2: Filler</h2>
                 <p>This article is here to make the blog look more full...</p>
             </a>
 
-            <a href="/blog-posts/article3.html" class="data-row blog-link">
+            <a href="blog-posts/article3.html" class="data-row blog-link">
                 <h2>Article 3: Lorem Ipsum</h2>
                 <p>Lorem ipsum dolor sit amet...</p>
             </a>
 
-            <a href="/blog-posts/article4.html" class="data-row blog-link">
+            <a href="blog-posts/article4.html" class="data-row blog-link">
                 <h2>Article 4: New Tablet Keyboard Case And Acode</h2>
                 <p>I setup an android IDE and Alpine Linux terminal on my tablet and got a new keyboard case to use them with.</p>
             </a>
@@ -42,7 +42,7 @@
     <p>&copy; 2026 D R Jones. All rights reserved.</p>
     </footer>
     <script>
-        fetch('/includes/links-column.html')
+        fetch('includes/links-column.html')
             .then(response => response.text())
             .then(data => {
                 const container = document.getElementById('links-column-container');
